@@ -1,24 +1,21 @@
-ADAM TOITURE — site vitrine One Page, mobile-first, en français.
+ADAM TOITURE — Site vitrine
 
-MISE EN LIGNE GRATUITE AVEC GITHUB PAGES
-1. Connectez-vous à GitHub.
-2. Créez un dépôt public, par exemple adam-toiture.
-3. Ajoutez index.html à la racine du dépôt.
-4. Allez dans Settings > Pages.
-5. Dans Build and deployment, choisissez Deploy from a branch.
-6. Sélectionnez main et /(root), puis Save.
-7. Attendez la publication et ouvrez l'adresse fournie par GitHub Pages.
+Contenu :
+- index.html : site vitrine responsive en français
+- assets/ : logo et images locales utilisées par le site
 
-FONCTIONNALITÉS
-- Mise en page responsive, pensée d'abord pour les smartphones.
-- Navigation par sections dans une seule page.
-- Liens actifs téléphone, WhatsApp et e-mail.
-- Formulaire de devis qui prépare une demande WhatsApp.
-- Coordonnées et numéro TVA affichés.
+Publication GitHub Pages :
+1. Décompressez ce dossier.
+2. Dans votre dépôt GitHub adam-toiture, remplacez index.html et ajoutez le dossier assets complet.
+3. Gardez README.txt si vous le souhaitez.
+4. Dans Settings > Pages, choisissez Deploy from a branch, branche main et dossier /(root).
 
-À FAIRE AVANT PUBLICATION
-- Remplacer les photos illustratives par des photos réelles des chantiers ADAM TOITURE.
-- Ne pas publier de faux avis clients : ajouter uniquement des avis authentiques avec accord.
-- Vérifier les coordonnées, le numéro TVA et la zone d'intervention.
-- Le formulaire ouvre WhatsApp et ne stocke pas les données.
-- Les images sont chargées depuis Unsplash et nécessitent une connexion Internet.
+Les images sont stockées localement dans assets : le site ne dépend plus de liens d’images externes.
+Les visuels de toiture sont illustratifs et ne doivent pas être présentés comme des chantiers réellement exécutés par l’entreprise.
+
+Coordonnées affichées :
+ADAM TOITURE
+0487 52 20 22
+elbahoudi1975@gmail.com
+Guldenschaapstraat 6, 1800 Vilvoorde, Belgique
+TVA : BE1041270353
